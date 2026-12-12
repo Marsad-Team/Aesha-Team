@@ -31,7 +31,6 @@ export default function EgyptAR() {
   const viewerRef = useRef<ModelViewerElement>(null);
 
   const [loaded, setLoaded] = useState(false);
-  const [arAvailable, setArAvailable] = useState(false);
   const [error, setError] = useState("");
 
   useEffect(() => {
@@ -40,7 +39,6 @@ export default function EgyptAR() {
 
     const handleLoad = () => {
       setLoaded(true);
-      setArAvailable(viewer.canActivateAR);
     };
 
     const handleError = () => {
